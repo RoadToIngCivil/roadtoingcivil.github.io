@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <title>Rutirol — Productividad, Hábitos y Rutinas Gamificadas</title>
+  <meta name="description" content="Rutirol: organiza tus hábitos, diario personal, agenda con alarmas, finanzas y entrenamiento en una experiencia gamificada." />
+  <style>
+    :root {
+      --bg: #0a071e;
+      --bg-card: #141032;
+      --bg-soft: #1b1542;
+      --border: rgba(168, 85, 247, 0.35);
+      --primary: #a855f7;
+      --primary-strong: #7c3aed;
+      --accent: #38bdf8;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --dim: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top center, #1e1348 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 900;
+      font-size: 1.35rem;
+      letter-spacing: 0.4px;
+    }
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 6px 20px rgba(124, 58, 237, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--dim);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--primary), var(--primary-strong));
+      color: #fff;
+    }
+    .hero {
+      text-align: center;
+      padding: 44px 12px 32px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      margin: 0 0 14px;
+      line-height: 1.15;
+    }
+    .hero p {
+      max-width: 660px;
+      margin: 0 auto 26px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--primary-strong));
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(124, 58, 237, 0.4);
+    }
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: #e9d5ff;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .support-box {
+      margin-top: 32px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      text-align: center;
+    }
+    .support-box a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      color: var(--dim);
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 20px;
+    }
+    footer a {
+      color: #d8b4fe;
+      text-decoration: none;
+    }
+    [data-lang="en"] { display: none; }
+    body.lang-en [data-lang="es"] { display: none; }
+    body.lang-en [data-lang="en"] { display: block; }
+    body.lang-en span[data-lang="en"], body.lang-en a[data-lang="en"] { display: inline; }
+    body.lang-en span[data-lang="es"], body.lang-en a[data-lang="es"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="logo.png" alt="Rutirol" class="brand-logo" />
+        <span>Rutirol</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn active" id="btn-es" onclick="setLang('es')">Español</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="pill">
+        <span data-lang="es">Productividad &bull; Hábitos &bull; RPG Personal</span>
+        <span data-lang="en">Productivity &bull; Habits &bull; Personal RPG</span>
+      </div>
+      <h1 data-lang="es">Convierte tu disciplina diaria en una aventura con Rutirol</h1>
+      <h1 data-lang="en">Turn your daily discipline into an adventure with Rutirol</h1>
+      <p data-lang="es">
+        Organiza tus hábitos, agenda con alarmas puntuales, diario enriquecido con adjuntos, finanzas personales,
+        entrenamiento y recetas en una sola app privada guardada localmente en tu dispositivo.
+      </p>
+      <p data-lang="en">
+        Organize your habits, schedule with punctual alarms, rich diary with attachments, personal finance,
+        workouts, and recipes in a single private app stored locally on your device.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="privacy.html" id="privacy-link-es" data-lang="es">Política de Privacidad</a>
+        <a class="btn btn-primary" href="privacy.html?lang=en" id="privacy-link-en" data-lang="en">Privacy Policy</a>
+        <a class="btn btn-secondary" href="#soporte">
+          <span data-lang="es">Contacto y Soporte</span>
+          <span data-lang="en">Support &amp; Contact</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3 data-lang="es">Hábitos, Rachas y Héroes</h3>
+        <h3 data-lang="en">Habits, Streaks &amp; Heroes</h3>
+        <p data-lang="es">Crea misiones diarias o puntuales, sostén tu racha con salvavidas, forja cristales con esquirlas y desbloquea una colección de 50 héroes.</p>
+        <p data-lang="en">Create daily or one-time quests, protect your streak with lifebuoys, forge crystals from shards, and unlock a collection of 50 heroes.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="es">Diario, Notas y PDF</h3>
+        <h3 data-lang="en">Journal, Notes &amp; PDF</h3>
+        <p data-lang="es">Editor continuo con formato de texto, carpetas protegidas por PIN, listas de pendientes, imágenes, grabaciones de voz, documentos, enlaces y exportación a PDF.</p>
+        <p data-lang="en">Continuous rich-text editor, PIN-locked folders, checklists, images, voice notes, documents, links, and PDF export.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="es">Agenda y Alarmas Exactas</h3>
+        <h3 data-lang="en">Schedule &amp; Exact Alarms</h3>
+        <p data-lang="es">Recordatorios programados, despertador nativo de pantalla completa para eventos críticos, calendario mensual de recompensas y widget de escritorio.</p>
+        <p data-lang="en">Scheduled reminders, full-screen native alarm for critical events, monthly reward calendar, and home screen widget.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="es">Finanzas, Ejercicio y Recetas</h3>
+        <h3 data-lang="en">Finance, Workouts &amp; Recipes</h3>
+        <p data-lang="es">Control de cuentas, presupuestos y transferencias; rutinas de ejercicio con cálculo de 1RM y estadísticas; y catálogo personal de recetas.</p>
+        <p data-lang="en">Track accounts, budgets, and transfers; workout routines with 1RM calculator and charts; plus a personal recipe catalog.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="es">Privacidad Local + Respaldo</h3>
+        <h3 data-lang="en">Local-First Privacy + Backup</h3>
+        <p data-lang="es">Tus datos viven en tu dispositivo sin servidores propios. Puedes exportar copias locales cifradas o activar el respaldo opcional en tu carpeta privada de Google Drive.</p>
+        <p data-lang="en">Your data stays on your device with no proprietary servers. Export encrypted local backups or enable optional backup to your hidden Google Drive app folder.</p>
+      </div>
+    </section>
+
+    <section class="support-box" id="soporte">
+      <h2 style="margin-top:0;" data-lang="es">Soporte Técnico</h2>
+      <h2 style="margin-top:0;" data-lang="en">Technical Support</h2>
+      <p data-lang="es" style="color: var(--muted);">
+        ¿Tienes dudas sobre Rutirol o sobre tus datos? Escríbenos a:
+        <br />
+        <a href="mailto:desarrolloroad@gmail.com">desarrolloroad@gmail.com</a>
+      </p>
+      <p data-lang="en" style="color: var(--muted);">
+        Have questions about Rutirol or your data? Contact us at:
+        <br />
+        <a href="mailto:desarrolloroad@gmail.com">desarrolloroad@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        &copy; <span id="year"></span> Rutirol (<code>com.rticdev.rutirol</code>) &bull;
+        <a href="privacy.html" data-lang="es">Política de Privacidad</a>
+        <a href="privacy.html?lang=en" data-lang="en">Privacy Policy</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.body.classList.toggle('lang-en', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'es';
+      document.getElementById('btn-es').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+    }
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'en' || q === 'es') {
+        setLang(q);
+      } else if ((navigator.language || '').toLowerCase().startsWith('en')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>

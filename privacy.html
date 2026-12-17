@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <!--
+    CUANDO TENGAS TU PÁGINA WEB PROPIA:
+    Descomenta la línea de abajo y cambia la URL por la de tu dominio definitivo
+    para redirigir automáticamente a cualquier usuario o enlace antiguo hacia tu nueva web:
+    <meta http-equiv="refresh" content="0; url=https://tudominio.com/rutirol/privacy" />
+  -->
+  <title>Política de Privacidad / Privacy Policy — Rutirol</title>
+  <style>
+    :root {
+      --bg: #0a071e;
+      --bg-card: #141032;
+      --border: rgba(168, 85, 247, 0.35);
+      --primary: #a855f7;
+      --primary-strong: #7c3aed;
+      --accent: #38bdf8;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --dim: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top center, #1e1348 0%, var(--bg) 50%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      margin-bottom: 26px;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #d8b4fe;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--dim);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--primary), var(--primary-strong));
+      color: #fff;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 26px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.7rem, 3.5vw, 2.3rem);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      color: #e9d5ff;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.97rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 0;
+    }
+    li { margin-bottom: 6px; }
+    .meta {
+      color: var(--dim);
+      font-size: 0.88rem;
+      margin-bottom: 20px;
+    }
+    a { color: var(--accent); }
+    .highlight {
+      border-left: 4px solid var(--primary);
+      padding-left: 14px;
+      margin: 12px 0;
+    }
+    [data-lang="en"] { display: none; }
+    body.lang-en [data-lang="es"] { display: none; }
+    body.lang-en [data-lang="en"] { display: block; }
+    body.lang-en span[data-lang="en"], body.lang-en a[data-lang="en"] { display: inline; }
+    body.lang-en span[data-lang="es"], body.lang-en a[data-lang="es"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="back-link" href="index.html">
+        <img src="logo.png" alt="Rutirol" class="brand-logo" />
+        <span data-lang="es">&larr; Volver a Rutirol</span>
+        <span data-lang="en">&larr; Back to Rutirol</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn active" id="btn-es" onclick="setLang('es')">Español</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ===================== ESPAÑOL ===================== -->
+    <main data-lang="es">
+      <h1>Política de Privacidad de Rutirol</h1>
+      <p class="meta">
+        Aplicación: <strong>Rutirol</strong> (<code>com.rticdev.rutirol</code>) &bull;
+        Última actualización: <strong>15 de diciembre de 2026</strong>
+      </p>
+
+      <div class="card">
+        <h2>1. Información General</h2>
+        <p>
+          Esta Política de Privacidad describe cómo la aplicación móvil <strong>Rutirol</strong> recopila, almacena
+          y protege la información de sus usuarios. Respetamos tu privacidad bajo un enfoque de almacenamiento local
+          primero (<em>local-first</em>): no vendemos, alquilamos ni compartimos tu información personal con terceros.
+        </p>
+        <p>
+          Contacto del desarrollador: <a href="mailto:desarrolloroad@gmail.com">desarrolloroad@gmail.com</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. Datos que se guardan localmente en tu dispositivo</h2>
+        <p>
+          Toda tu información de productividad y juego se almacena de forma local en tu dispositivo Android, incluyendo:
+        </p>
+        <ul>
+          <li>Nombre o alias de perfil y preferencias visuales (idioma, tema, formato de hora y PIN opcional del diario).</li>
+          <li>Hábitos, misiones, rachas, reportes semanales/mensuales y progreso de colección de héroes.</li>
+          <li>Notas de diario, listas de pendientes y archivos adjuntos creados o elegidos por ti (fotos, notas de voz, documentos y enlaces).</li>
+          <li>Eventos de agenda, registros de entrenamiento, recetas personalizadas y registros de finanzas personales.</li>
+        </ul>
+        <p class="highlight">
+          Rutirol no opera servidores propios para almacenar tus notas, finanzas, hábitos ni archivos personales.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>3. Copia de seguridad opcional en Google Drive</h2>
+        <p>
+          Si decides activar voluntariamente la copia de seguridad en la nube mediante <strong>Google Sign-In</strong>,
+          Rutirol solicita únicamente el alcance restringido <code>https://www.googleapis.com/auth/drive.appdata</code>
+          (la carpeta oculta privada de la aplicación en tu Google Drive, llamada <em>appDataFolder</em>).
+        </p>
+        <ul>
+          <li><strong>Acceso limitado:</strong> Rutirol no puede ver, leer, modificar ni eliminar ningún otro archivo o carpeta de tu Google Drive personal.</li>
+          <li><strong>Finalidad exclusiva:</strong> guardar y restaurar tus propios archivos de respaldo de Rutirol cuando tú lo solicites o programes.</li>
+          <li><strong>Seguridad:</strong> las copias viajan cifradas mediante HTTPS/TLS y pueden protegerse adicionalmente mediante cifrado local integrado en la aplicación.</li>
+        </ul>
+        <p class="highlight">
+          El uso que hace Rutirol de la información recibida desde las API de Google cumple con la
+          <strong>Política de Datos de Usuario de los Servicios API de Google</strong>, incluidos los requisitos de
+          <strong>Uso Limitado</strong> (<em>Limited Use</em>). Los datos de Google Drive no se utilizan para publicidad,
+          perfilado ni entrenamiento de modelos.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>4. Permisos del dispositivo</h2>
+        <p>Rutirol solo utiliza permisos del sistema necesarios para sus funciones:</p>
+        <ul>
+          <li><strong>Cámara (<code>CAMERA</code>) y Micrófono (<code>RECORD_AUDIO</code>):</strong> permisos opcionales bajo demanda. Se solicitan únicamente cuando decides tomar una foto para tu perfil/receta/diario o grabar una nota de voz.</li>
+          <li><strong>Notificaciones y Alarmas (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code>):</strong> para entregar recordatorios puntuales de hábitos, temporizador dental y pantalla de alarma de la agenda incluso tras reiniciar el teléfono.</li>
+          <li><strong>Acceso a Internet (<code>INTERNET</code>):</strong> se utiliza únicamente para la copia opcional en Google Drive, la consulta de días festivos públicos según el país seleccionado (sin enviar datos personales) y la apertura de enlaces externos que tú toques.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. Servicios de terceros y publicidad</h2>
+        <p>
+          La aplicación utiliza servicios de Google Play / Google Drive API únicamente si vinculas tu cuenta de Google
+          para copias de seguridad. Para mostrar días festivos locales en el calendario, puede consultar la API pública
+          de festivos enviando exclusivamente el código de país y el año.
+        </p>
+        <p>
+          La versión actual de Rutirol no muestra anuncios publicitarios ni recopila identificadores publicitarios.
+          Si en una futura actualización se integra publicidad (como Google AdMob), esta política y la ficha de la tienda
+          se actualizarán previamente para informarte con total transparencia.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>6. Control y eliminación de tus datos</h2>
+        <ul>
+          <li><strong>Datos locales:</strong> puedes borrar todos los datos desde la aplicación (<em>Ajustes &rarr; Borrar datos</em>) o desinstalando Rutirol.</li>
+          <li><strong>Copia en Google Drive:</strong> puedes desconectar tu cuenta dentro de Rutirol (<em>Ajustes &rarr; Respaldo en la nube</em>) y revocar el acceso en cualquier momento desde <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>7. Privacidad de menores</h2>
+        <p>
+          Rutirol no está dirigida a menores de 13 años y no recopila de manera intencional información personal identificable de niños.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>8. Cambios a esta política y contacto</h2>
+        <p>
+          Podemos actualizar esta Política de Privacidad cuando agreguemos nuevas funciones. Cualquier cambio se publicará
+          en esta página con su nueva fecha de actualización. Si tienes preguntas o solicitudes sobre privacidad,
+          contáctanos en <a href="mailto:desarrolloroad@gmail.com">desarrolloroad@gmail.com</a>.
+        </p>
+      </div>
+    </main>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <main data-lang="en">
+      <h1>Rutirol Privacy Policy</h1>
+      <p class="meta">
+        Application: <strong>Rutirol</strong> (<code>com.rticdev.rutirol</code>) &bull;
+        Last updated: <strong>December 15, 2026</strong>
+      </p>
+
+      <div class="card">
+        <h2>1. General Information</h2>
+        <p>
+          This Privacy Policy explains how the <strong>Rutirol</strong> mobile application handles and protects user
+          information. We follow a strict <em>local-first</em> approach: we do not sell, rent, or trade your personal
+          data to third parties.
+        </p>
+        <p>
+          Developer contact: <a href="mailto:desarrolloroad@gmail.com">desarrolloroad@gmail.com</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>
+          All of your productivity and game data is stored locally on your Android device, including:
+        </p>
+        <ul>
+          <li>Profile display name and UI preferences (language, theme, time format, and optional diary PIN).</li>
+          <li>Habits, quests, streaks, weekly/monthly reports, and hero collection progress.</li>
+          <li>Journal notes, checklists, and attachments you create or import (photos, voice recordings, documents, and links).</li>
+          <li>Schedule events, workout logs, custom recipes, and personal finance records.</li>
+        </ul>
+        <p class="highlight">
+          Rutirol does not operate proprietary servers to collect or store your personal notes, finances, habits, or files.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>3. Optional Google Drive Backup</h2>
+        <p>
+          If you voluntarily enable cloud backup via <strong>Google Sign-In</strong>, Rutirol requests only the
+          restricted scope <code>https://www.googleapis.com/auth/drive.appdata</code> (the hidden app-specific folder
+          in your Google Drive known as <em>appDataFolder</em>).
+        </p>
+        <ul>
+          <li><strong>Isolated access:</strong> Rutirol cannot view, read, modify, or delete any other files or folders in your personal Google Drive.</li>
+          <li><strong>Single purpose:</strong> exclusively creating and restoring your own Rutirol backup files when triggered or scheduled by you.</li>
+          <li><strong>Security:</strong> backups are encrypted in transit via HTTPS/TLS and can be protected with built-in encryption.</li>
+        </ul>
+        <p class="highlight">
+          Rutirol's use and transfer of information received from Google APIs strictly adhere to the
+          <strong>Google API Services User Data Policy</strong>, including the <strong>Limited Use</strong> requirements.
+          Google Drive data is never used for advertising, profiling, or AI/model training.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>4. Device Permissions</h2>
+        <p>Rutirol only requests system permissions required for user-initiated features:</p>
+        <ul>
+          <li><strong>Camera (<code>CAMERA</code>) &amp; Microphone (<code>RECORD_AUDIO</code>):</strong> optional, on-demand permissions requested only when you choose to take a photo or record a voice note.</li>
+          <li><strong>Notifications &amp; Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code>):</strong> used to deliver punctual habit reminders, teeth-brushing timers, and full-screen schedule alarms even after device reboot.</li>
+          <li><strong>Internet Access (<code>INTERNET</code>):</strong> used only for optional Google Drive backup, fetching public holidays by country/year (without personal data), and opening external links you explicitly tap.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. Third-Party Services &amp; Advertising</h2>
+        <p>
+          Google Play Services and Google Drive API are used solely if you link your Google account for cloud backups.
+          Public calendar holidays may query a public holiday endpoint using only your selected country code and year.
+        </p>
+        <p>
+          The current release of Rutirol does not display ads and does not collect advertising identifiers.
+          If advertising (such as Google AdMob) is added in a future update, this Privacy Policy and store disclosures
+          will be updated in advance.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>6. Data Control &amp; Deletion</h2>
+        <ul>
+          <li><strong>Local data:</strong> you can erase all data inside the app (<em>Settings &rarr; Delete Data</em>) or by uninstalling Rutirol.</li>
+          <li><strong>Google Drive backup:</strong> you can disconnect your account in Rutirol (<em>Settings &rarr; Cloud Backup</em>) and revoke access anytime at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>7. Children's Privacy</h2>
+        <p>
+          Rutirol is not directed at children under 13 years of age and does not knowingly collect personal data from children.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>8. Changes &amp; Contact</h2>
+        <p>
+          We may update this Privacy Policy as new features are introduced. Updates will be posted on this page with a
+          revised effective date. For any privacy questions or requests, contact us at
+          <a href="mailto:desarrolloroad@gmail.com">desarrolloroad@gmail.com</a>.
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.body.classList.toggle('lang-en', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'es';
+      document.getElementById('btn-es').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+    }
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'en' || q === 'es') {
+        setLang(q);
+      } else if ((navigator.language || '').toLowerCase().startsWith('en')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
