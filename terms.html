@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <!--
+    CUANDO TENGAS TU PÁGINA WEB PROPIA:
+    Descomenta la línea de abajo y cambia la URL por la de tu dominio definitivo:
+    <meta http-equiv="refresh" content="0; url=https://tudominio.com/rutirol/terms" />
+  -->
+  <title>Condiciones del Servicio / Terms of Service — Rutirol</title>
+  <style>
+    :root {
+      --bg: #0a071e;
+      --bg-card: #141032;
+      --border: rgba(168, 85, 247, 0.35);
+      --primary: #a855f7;
+      --primary-strong: #7c3aed;
+      --accent: #38bdf8;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --dim: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top center, #1e1348 0%, var(--bg) 50%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      margin-bottom: 26px;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #d8b4fe;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--dim);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--primary), var(--primary-strong));
+      color: #fff;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.7rem, 3.5vw, 2.3rem);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: #e9d5ff;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      padding-left: 20px;
+      margin: 6px 0 0;
+    }
+    li { margin-bottom: 6px; }
+    li:last-child { margin-bottom: 0; }
+    .meta {
+      color: var(--dim);
+      font-size: 0.88rem;
+      margin-bottom: 20px;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      color: var(--dim);
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 18px;
+    }
+    footer a {
+      color: #d8b4fe;
+      text-decoration: none;
+    }
+    [data-lang="en"] { display: none; }
+    body.lang-en [data-lang="es"] { display: none; }
+    body.lang-en [data-lang="en"] { display: block; }
+    body.lang-en span[data-lang="en"], body.lang-en a[data-lang="en"] { display: inline; }
+    body.lang-en span[data-lang="es"], body.lang-en a[data-lang="es"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="back-link" href="index.html">
+        <img src="logo.png" alt="Rutirol" class="brand-logo" />
+        <span data-lang="es">&larr; Volver a Rutirol</span>
+        <span data-lang="en">&larr; Back to Rutirol</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn active" id="btn-es" onclick="setLang('es')">Español</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ===================== ESPAÑOL ===================== -->
+    <main data-lang="es">
+      <h1>Condiciones del Servicio de Rutirol</h1>
+      <p class="meta">
+        Aplicación: <strong>Rutirol</strong> (<code>com.rticdev.rutirol</code>) &bull;
+        Última actualización: <strong>24 de diciembre de 2026</strong>
+      </p>
+
+      <div class="card">
+        <h2>1. Aceptación y Edad Mínima</h2>
+        <p>
+          Al descargar o usar <strong>Rutirol</strong>, aceptas estas Condiciones del Servicio y nuestra
+          <a href="privacy.html">Política de Privacidad</a>. Si no estás de acuerdo, no utilices la aplicación.
+        </p>
+        <p>
+          Debes tener al menos <strong>13 años</strong> (o la edad mínima legal en tu país) para usar Rutirol.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. Licencia y Uso Permitido</h2>
+        <p>
+          Te concedemos una licencia personal, gratuita, no exclusiva y revocable para usar Rutirol en dispositivos
+          Android compatibles.
+        </p>
+        <ul>
+          <li>No puedes copiar, descompilar, modificar, redistribuir ni explotar comercialmente la aplicación o sus recursos sin autorización escrita.</li>
+          <li>Todo el contenido que creas dentro de la app (notas, fotos, audios, recetas y registros) es exclusivamente tuyo.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Tus Datos, Respaldos y PIN del Diario</h2>
+        <p>
+          Rutirol almacena tus datos localmente en tu dispositivo y no opera servidores propios para custodiar tu información.
+        </p>
+        <ul>
+          <li>Eres responsable de hacer copias de seguridad periódicas (locales o mediante tu propia cuenta de Google Drive).</li>
+          <li>No podemos recuperar datos perdidos por desinstalación, fallos del teléfono, borrado accidental u olvido del PIN del diario.</li>
+          <li>Si activas el respaldo en Google Drive, el almacenamiento en la nube queda sujeto además a las condiciones de Google.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Alarmas y Recordatorios</h2>
+        <p>
+          Rutirol programa notificaciones y alarmas mediante las herramientas del sistema Android. Dado que las políticas
+          de batería, modo silencio o ajustes de cada fabricante pueden retrasar o impedir una alerta, no garantizamos su
+          entrega en todos los casos. No utilices la app como único medio para recordatorios médicos o situaciones críticas.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>5. Finanzas, Entrenamiento y Recetas (Sin Asesoría Profesional)</h2>
+        <ul>
+          <li><strong>Finanzas personales:</strong> es un registro manual privado. Rutirol no conecta con bancos, no procesa pagos ni brinda asesoría financiera, tributaria o contable.</li>
+          <li><strong>Ejercicio y rutinas:</strong> los registros, ejercicios y cálculos de progreso son solo informativos y no sustituyen la orientación médica ni de un entrenador certificado.</li>
+          <li><strong>Recetas:</strong> verifica siempre por tu cuenta los ingredientes, alergias y preparación segura de los alimentos.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>6. Recompensas y Elementos Virtuales</h2>
+        <p>
+          Las esquirlas, cristales, salvavidas, rachas y héroes desbloqueables son elementos virtuales dentro de la app sin
+          valor monetario real. No se pueden vender, transferir ni canjear por dinero, y podemos ajustar su balance o
+          funcionamiento en futuras actualizaciones.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>7. Propiedad Intelectual</h2>
+        <p>
+          El código, la interfaz, el nombre <strong>Rutirol</strong>, los personajes, ilustraciones, sonidos y textos
+          integrados en la aplicación pertenecen a su desarrollador o se usan bajo licencias válidas.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>8. Actualizaciones, Publicidad y Cambios</h2>
+        <p>
+          Podemos actualizar, modificar o descontinuar funciones para mejorar la app. Rutirol es gratuita actualmente; si en
+          el futuro incorporamos anuncios publicitarios o compras opcionales dentro de Google Play, se informará claramente
+          en la app, en la ficha de la tienda y en estos documentos.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>9. Limitación de Responsabilidad</h2>
+        <p>
+          Rutirol se proporciona <strong>&laquo;tal cual&raquo;</strong> y <strong>&laquo;según disponibilidad&raquo;</strong>,
+          sin garantías de funcionamiento ininterrumpido o libre de errores. En la máxima medida permitida por la ley aplicable,
+          el desarrollador no será responsable por pérdida de datos, daños indirectos, fallos de servicios de terceros ni
+          perjuicios derivados del uso o la imposibilidad de uso de la aplicación.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>10. Modificaciones y Contacto</h2>
+        <p>
+          Podemos actualizar estas Condiciones ocasionalmente; la versión vigente siempre estará publicada en esta dirección
+          con su fecha de actualización. Si sigues usando Rutirol tras un cambio, aceptas las condiciones actualizadas.
+        </p>
+        <p>
+          Contacto: <a href="mailto:desarrolloroad@gmail.com">desarrolloroad@gmail.com</a>
+        </p>
+      </div>
+    </main>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <main data-lang="en">
+      <h1>Rutirol Terms of Service</h1>
+      <p class="meta">
+        Application: <strong>Rutirol</strong> (<code>com.rticdev.rutirol</code>) &bull;
+        Last updated: <strong>December 24, 2026</strong>
+      </p>
+
+      <div class="card">
+        <h2>1. Acceptance &amp; Minimum Age</h2>
+        <p>
+          By downloading or using <strong>Rutirol</strong>, you agree to these Terms of Service and our
+          <a href="privacy.html?lang=en">Privacy Policy</a>. If you do not agree, do not use the application.
+        </p>
+        <p>
+          You must be at least <strong>13 years old</strong> (or the minimum legal age in your country) to use Rutirol.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. License &amp; Acceptable Use</h2>
+        <p>
+          We grant you a personal, free, non-exclusive, revocable license to use Rutirol on compatible Android devices.
+        </p>
+        <ul>
+          <li>You may not copy, reverse-engineer, modify, redistribute, or commercially exploit the app or its assets without written permission.</li>
+          <li>All content you create inside the app (notes, photos, audio recordings, recipes, and logs) remains yours.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Your Data, Backups &amp; Journal PIN</h2>
+        <p>
+          Rutirol stores your data locally on your device and does not operate proprietary servers to host your information.
+        </p>
+        <ul>
+          <li>You are responsible for keeping regular backups (locally or in your own Google Drive account).</li>
+          <li>We cannot recover data lost due to uninstallation, device failure, accidental deletion, or a forgotten journal PIN.</li>
+          <li>If you enable Google Drive backup, cloud storage is also governed by Google's terms.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Alarms &amp; Reminders</h2>
+        <p>
+          Rutirol schedules notifications and alarms through native Android APIs. Because battery optimization, Do Not Disturb,
+          or device manufacturer restrictions may delay or block alerts, delivery is not guaranteed in every situation. Do not
+          rely on the app as your sole reminder for medical or safety-critical events.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>5. Finance, Workouts &amp; Recipes (No Professional Advice)</h2>
+        <ul>
+          <li><strong>Personal finance:</strong> manual self-tracking only. Rutirol does not connect to banks, process payments, or provide financial, tax, or accounting advice.</li>
+          <li><strong>Workouts &amp; habits:</strong> logs, exercises, and progress metrics are for informational use only and do not replace medical advice or certified coaching.</li>
+          <li><strong>Recipes:</strong> always verify ingredients, allergies, and food safety on your own.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>6. Virtual Items &amp; Gamification</h2>
+        <p>
+          Shards, crystals, lifebuoys, streaks, and unlockable heroes are virtual in-app items with no monetary value.
+          They cannot be sold, transferred, or redeemed for cash, and we may adjust their balance or mechanics in future updates.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>7. Intellectual Property</h2>
+        <p>
+          The source code, interface, <strong>Rutirol</strong> name, characters, artwork, audio assets, and bundled copy
+          belong to the developer or are used under valid licenses.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>8. Updates, Advertising &amp; Future Changes</h2>
+        <p>
+          We may update, modify, or discontinue features to improve the app. Rutirol is currently free; if we introduce
+          advertising or optional Google Play in-app purchases in future versions, we will disclose them clearly in the app,
+          store listing, and these documents.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>9. Disclaimer &amp; Limitation of Liability</h2>
+        <p>
+          Rutirol is provided <strong>&ldquo;as is&rdquo;</strong> and <strong>&ldquo;as available&rdquo;</strong>, without
+          warranties of uninterrupted or error-free operation. To the maximum extent permitted by applicable law, the developer
+          is not liable for data loss, indirect damages, third-party service outages, or losses arising from your use of or
+          inability to use the app.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>10. Changes &amp; Contact</h2>
+        <p>
+          We may update these Terms from time to time; the current version is always posted on this page with its effective
+          date. Continued use of Rutirol after an update means you accept the revised Terms.
+        </p>
+        <p>
+          Contact: <a href="mailto:desarrolloroad@gmail.com">desarrolloroad@gmail.com</a>
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        &copy; <span id="year"></span> Rutirol (<code>com.rticdev.rutirol</code>) &bull;
+        <a href="privacy.html" data-lang="es">Política de Privacidad</a>
+        <a href="privacy.html?lang=en" data-lang="en">Privacy Policy</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.body.classList.toggle('lang-en', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'es';
+      document.getElementById('btn-es').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+    }
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'en' || q === 'es') {
+        setLang(q);
+      } else if ((navigator.language || '').toLowerCase().startsWith('en')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
